@@ -24,7 +24,7 @@ REALMKEEPER is a gamified dark-fantasy chore RPG powered by **React**, **Tailwin
    ```env
    PORT=3001
    GEMINI_API_KEY=your_gemini_api_key_here
-   GEMINI_MODEL=gemini-2.5-flash
+   GEMINI_MODEL=gemini-3.8-flash
    ```
    *(If `GEMINI_API_KEY` is left blank, the server runs in clearly labelled Demo Verification Mode.)*
 
