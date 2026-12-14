@@ -1,0 +1,67 @@
+export const REGIONS = [
+  {
+    id: 'forgotten_village',
+    name: 'Forgotten Village',
+    subtitle: 'Cleaning & Organizing',
+    lore: 'Once bustling with lantern-lit cottages, the village fell into disarray under The Procrastination. Tidying your living space rekindles its hearths.',
+    restoredEffect: 'Lanterns flicker back to life and cobblestone streets gleam under starlight.',
+    unlockRequirement: 0, // Unlocked from start
+    themeColor: 'amber',
+    gradient: 'from-amber-900/40 via-stone-900/70 to-slate-950',
+    accentText: 'text-amber-300',
+    borderColor: 'border-amber-500/35',
+    barColor: 'from-amber-400 to-orange-500',
+  },
+  {
+    id: 'enchanted_forest',
+    name: 'Enchanted Forest',
+    subtitle: 'Gardening & Plant Care',
+    lore: 'Ancient silverwood trees droop in the mist. Tending to living plants and greenery awakens the forest spirits.',
+    restoredEffect: 'Emerald leaves shimmer with bioluminescent dew and blossoms unfurl.',
+    unlockRequirement: 0, // Unlocked from start
+    themeColor: 'emerald',
+    gradient: 'from-emerald-900/40 via-teal-950/70 to-slate-950',
+    accentText: 'text-emerald-300',
+    borderColor: 'border-emerald-500/35',
+    barColor: 'from-emerald-400 to-teal-500',
+  },
+  {
+    id: 'crystal_river',
+    name: 'Crystal River',
+    subtitle: 'Washing & Kitchen Care',
+    lore: 'The sacred waters turned murky when dishes piled high. Cleansing your kitchen purifies the flowing currents of Aetheria.',
+    restoredEffect: 'Pure sapphire water sparkles and flows freely across crystal stones.',
+    unlockRequirement: 0, // Unlocked from start
+    themeColor: 'cyan',
+    gradient: 'from-cyan-900/40 via-sky-950/70 to-slate-950',
+    accentText: 'text-cyan-300',
+    borderColor: 'border-cyan-500/35',
+    barColor: 'from-cyan-400 to-blue-500',
+  },
+  {
+    id: 'ancient_library',
+    name: 'Ancient Library',
+    subtitle: 'Studying & Knowledge',
+    lore: 'Scrolls and tomes lie scattered across forgotten halls. Organizing your study space and focusing your mind restores lost wisdom.',
+    restoredEffect: 'Floating candles ignite and golden runes illuminate the grand archives.',
+    unlockRequirement: 1, // Unlocks after 1 completed quest anywhere
+    themeColor: 'violet',
+    gradient: 'from-violet-900/40 via-purple-950/70 to-slate-950',
+    accentText: 'text-violet-300',
+    borderColor: 'border-violet-500/35',
+    barColor: 'from-violet-400 to-fuchsia-500',
+  },
+  {
+    id: 'shadow_castle',
+    name: 'Shadow Castle',
+    subtitle: 'Epic & Endurance Challenges',
+    lore: 'The obsidian citadel where The Procrastination Wraith broods. Only high-effort trials can shatter its dark barriers.',
+    restoredEffect: 'Darkness fractures as golden dawn pierces the obsidian spires.',
+    unlockRequirement: 2, // Unlocks after 2 completed quests anywhere
+    themeColor: 'rose',
+    gradient: 'from-rose-950/50 via-purple-950/70 to-slate-950',
+    accentText: 'text-rose-300',
+    borderColor: 'border-rose-500/35',
+    barColor: 'from-rose-400 to-amber-500',
+  },
+];
